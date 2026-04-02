@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HashTags</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Hashtags</h1>
+        <p class="subtitle">From this page’s main content</p>
+      </header>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <section id="preview-section" class="section hidden">
+        <label class="label">Preview <span class="hint">(first lines)</span></label>
+        <pre id="preview" class="preview"></pre>
+      </section>
+
+      <section class="section">
+        <label class="label" for="tags">Tags</label>
+        <textarea id="tags" class="tags-input" readonly rows="6" placeholder="Open the popup on a page with text…"></textarea>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="refresh" class="btn btn-secondary">Refresh</button>
+        <button type="button" id="copy" class="btn btn-primary">Copy to clipboard</button>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
